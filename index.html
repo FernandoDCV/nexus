@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS CAJIAS | Ingeniería & Mentalidad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+            color: #e0e0e0;
+        }
+        h1, h2, h3, .brand-font {
+            font-family: 'Urbanist', sans-serif;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #00e5ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-glass {
+            background: rgba(15, 15, 17, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .border-nexus {
+            border-color: rgba(0, 229, 255, 0.3);
+        }
+        .shadow-nexus {
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.1);
+        }
+        .hover-nexus:hover {
+            border-color: #00e5ff;
+            box-shadow: 0 0 30px rgba(0, 229, 255, 0.2);
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="text-2xl font-bold brand-font tracking-tighter">
+                    <span class="text-white">NC</span> <span class="text-[#00e5ff]">NEXUS CAJIAS</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-widest uppercase">
+                <a href="#inicio" class="hover:text-[#00e5ff] transition-colors">Inicio</a>
+                <a href="#servicios" class="hover:text-[#00e5ff] transition-colors">Servicios</a>
+                <a href="#vision" class="hover:text-[#00e5ff] transition-colors">Visión</a>
+                <a href="#contacto" class="bg-[#00e5ff] text-black px-5 py-2 rounded-full hover:bg-white transition-all">Contacto</a>
+            </div>
+            <!-- Mobile Menu Icon (Lucide) -->
+            <button class="md:hidden text-white">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-height-[100vh] pt-32 pb-20 flex flex-col items-center justify-center text-center px-6">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#00e5ff]/5 rounded-full blur-[120px] -z-10"></div>
+        
+        <div class="inline-block px-4 py-1.5 mb-6 rounded-full border border-[#00e5ff]/30 bg-[#00e5ff]/5 text-[#00e5ff] text-xs font-bold tracking-[0.2em] uppercase">
+            Ingeniería de Software & Mentalidad
+        </div>
+        
+        <h1 class="text-5xl md:text-8xl font-bold mb-8 leading-tight tracking-tight">
+            Codifica tu <span class="text-gradient">Futuro.</span><br>
+            Diseña tu <span class="text-gradient">Realidad.</span>
+        </h1>
+        
+        <p class="max-w-2xl text-lg md:text-xl text-gray-400 mb-12 font-light leading-relaxed">
+            Unimos la excelencia técnica de la arquitectura de sistemas con la mentalidad necesaria para liderar la industria tecnológica global.
+        </p>
+        
+        <div class="flex flex-col md:flex-row gap-6">
+            <a href="#servicios" class="bg-white text-black px-10 py-4 rounded-full font-bold text-sm tracking-widest hover:bg-[#00e5ff] transition-all flex items-center gap-2">
+                VER SERVICIOS <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#contacto" class="border border-white/20 px-10 py-4 rounded-full font-bold text-sm tracking-widest hover:bg-white/10 transition-all">
+                AGENDAR CONSULTA
+            </a>
+        </div>
+    </section>
+
+    <!-- Marcas / Stats -->
+    <section class="py-20 border-y border-white/5 bg-black/50">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div>
+                <div class="text-4xl font-bold text-white mb-2 tracking-tighter">10+</div>
+                <div class="text-xs text-gray-500 tracking-[0.2em] uppercase">Años de Exp.</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-white mb-2 tracking-tighter">150+</div>
+                <div class="text-xs text-gray-500 tracking-[0.2em] uppercase">Proyectos</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-white mb-2 tracking-tighter">50+</div>
+                <div class="text-xs text-gray-500 tracking-[0.2em] uppercase">Mentorías</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-white mb-2 tracking-tighter">24/7</div>
+                <div class="text-xs text-gray-500 tracking-[0.2em] uppercase">Innovación</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-24">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">Soluciones de <span class="text-[#00e5ff]">Alto Nivel</span></h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Combinamos rigor técnico con una visión estratégica para escalar productos digitales.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Servicio 1 -->
+                <div class="bg-glass p-10 rounded-3xl hover-nexus border border-white/5 group">
+                    <div class="w-14 h-14 bg-[#00e5ff]/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#00e5ff] transition-colors">
+                        <i data-lucide="code-2" class="text-[#00e5ff] group-hover:text-black"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Desarrollo a Medida</h3>
+                    <p class="text-gray-400 font-light leading-relaxed">Software robusto, escalable y optimizado para las necesidades específicas de tu arquitectura de negocio.</p>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="bg-glass p-10 rounded-3xl hover-nexus border border-white/5 group">
+                    <div class="w-14 h-14 bg-[#00e5ff]/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#00e5ff] transition-colors">
+                        <i data-lucide="layout" class="text-[#00e5ff] group-hover:text-black"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Arquitectura de Sistemas</h3>
+                    <p class="text-gray-400 font-light leading-relaxed">Diseño de infraestructuras complejas, microservicios y bases de datos preparadas para el crecimiento masivo.</p>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="bg-glass p-10 rounded-3xl hover-nexus border border-white/5 group">
+                    <div class="w-14 h-14 bg-[#00e5ff]/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#00e5ff] transition-colors">
+                        <i data-lucide="brain-circuit" class="text-[#00e5ff] group-hover:text-black"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Mindset & Mentoría</h3>
+                    <p class="text-gray-400 font-light leading-relaxed">Programas de formación en mentalidad de ingeniería para desarrolladores que buscan el siguiente nivel profesional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visión Section -->
+    <section id="vision" class="py-32 bg-glass relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <div class="aspect-square bg-gradient-to-br from-[#00e5ff]/20 to-transparent rounded-3xl border border-[#00e5ff]/30 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800" alt="Tecnología Avanzada" class="w-full h-full object-cover opacity-60 mix-blend-luminosity">
+                </div>
+                <div class="absolute -bottom-10 -right-10 bg-[#00e5ff] p-8 rounded-2xl text-black font-bold hidden md:block">
+                    <div class="text-sm tracking-widest mb-1">MISIÓN</div>
+                    <div class="text-xl">Conectar Humanos con Tecnología</div>
+                </div>
+            </div>
+            
+            <div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-8 leading-tight tracking-tighter">Donde la Ingeniería se encuentra con la <span class="text-[#00e5ff]">Mentalidad.</span></h2>
+                <p class="text-gray-400 text-lg mb-8 font-light">
+                    En <strong>NEXUS CAJIAS</strong>, creemos que el código perfecto no sirve de nada sin una mente estratégica detrás. No solo construimos herramientas, construimos el legado digital de nuestros clientes.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-sm text-gray-300">
+                        <i data-lucide="check-circle-2" class="text-[#00e5ff] w-5 h-5"></i> Integridad Técnica y Transparencia
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-gray-300">
+                        <i data-lucide="check-circle-2" class="text-[#00e5ff] w-5 h-5"></i> Enfoque en Escalabilidad Global
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-gray-300">
+                        <i data-lucide="check-circle-2" class="text-[#00e5ff] w-5 h-5"></i> Innovación Continua en Stack Tecnológico
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto bg-glass p-12 md:p-20 rounded-[40px] border border-white/5 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-8 tracking-tighter">¿Listo para el <span class="text-gradient">Siguiente Nivel?</span></h2>
+            <p class="text-gray-400 mb-12 text-lg">Hablemos de tu proyecto o de cómo elevar tu carrera en tecnología.</p>
+            
+            <form class="grid gap-6 text-left">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Nombre completo" class="bg-black/40 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-[#00e5ff] transition-colors">
+                    <input type="email" placeholder="Email profesional" class="bg-black/40 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-[#00e5ff] transition-colors">
+                </div>
+                <textarea placeholder="Cuéntanos sobre tu necesidad..." rows="4" class="bg-black/40 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-[#00e5ff] transition-colors"></textarea>
+                <button type="submit" class="bg-[#00e5ff] text-black font-bold py-5 rounded-xl uppercase tracking-widest text-sm hover:bg-white transition-all shadow-nexus">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 border-t border-white/5 bg-black">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-center md:text-left">
+                <div class="text-2xl font-bold brand-font tracking-tighter mb-4">
+                    <span class="text-white">NC</span> <span class="text-[#00e5ff]">NEXUS CAJIAS</span>
+                </div>
+                <p class="text-xs text-gray-600 tracking-widest uppercase">&copy; 2026 NEXUS CAJIAS IDENTITY. Todos los derechos reservados.</p>
+            </div>
+            
+            <div class="flex gap-8">
+                <a href="#" class="text-gray-500 hover:text-[#00e5ff] transition-colors"><i data-lucide="instagram"></i></a>
+                <a href="#" class="text-gray-500 hover:text-[#00e5ff] transition-colors"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="text-gray-500 hover:text-[#00e5ff] transition-colors"><i data-lucide="github"></i></a>
+                <a href="#" class="text-gray-500 hover:text-[#00e5ff] transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializar iconos de Lucide
+        lucide.createIcons();
+
+        // Efecto de scroll suave para la navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
